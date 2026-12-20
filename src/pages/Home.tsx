@@ -8,6 +8,7 @@ import { useCaseStudies } from '../hooks/useCaseStudies';
 import { usePageMetadata } from '../hooks/usePageMetadata';
 
 const experience = [
+  { period: '2026', role: 'Software Engineering Intern', company: 'Mitter Pay' },
   { period: '2025—2026', role: 'Frontend Engineer', company: 'PK5 Holdings' },
   { period: '2024—2025', role: 'Software Engineer', company: 'Alozinotechno.com Ltd' },
   { period: '2022—2023', role: 'Front-end Web Developer', company: 'AfricInnovate' },
