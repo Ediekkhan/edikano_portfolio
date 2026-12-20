@@ -17,6 +17,12 @@ const skills = [
 // Timeline data
 const timeline = [
   {
+    year: "Nov 2026 - Oct 2026",
+    title: "Software Engineering Intern",
+    company: "Mitter Pay",
+    description: "I was tasked with building out responsive frontend interfaces to communicate complex security infrastructure clearly."
+  },
+  {
     year: "Dec 2025 - Aug 2026",
     title: "Frontend Engineer",
     company: "PK5 Holdings",
